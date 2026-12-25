@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="ko">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>앱으로 돌아가기</title>
+<body style="font-family:sans-serif;text-align:center;padding:20vh 24px">
+<p>테슬라 로그인이 끝났습니다.</p>
+<a id="go" style="display:inline-block;padding:16px 28px;background:#1F5FBF;color:#fff;border-radius:12px;text-decoration:none">앱으로 돌아가기</a>
+<script>
+  var target = "mymodely://callback" + location.search;
+  document.getElementById("go").href = target;
+  location.href = target;
+</script>
+</body>
+</html>
